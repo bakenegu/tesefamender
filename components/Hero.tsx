@@ -1,20 +1,43 @@
+'use client';
+
+import { useState, useEffect } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 
 export default function Hero() {
+    const images = ['/herosection1.png', '/herosetction2.jpeg'];
+    const [currentImageIndex, setCurrentImageIndex] = useState(0);
+
+    useEffect(() => {
+        const interval = setInterval(() => {
+            setCurrentImageIndex((prevIndex) => (prevIndex + 1) % images.length);
+        }, 6000); // Change image every 6 seconds
+
+        return () => clearInterval(interval);
+    }, [images.length]);
+
     return (
         <section className="relative w-full min-h-screen flex items-center justify-center overflow-hidden">
-            {/* Background Image */}
+            {/* Background Images with Cross-fade */}
             <div className="absolute inset-0 z-0 bg-brand-green">
-                <Image
-                    src="/img1.png"
-                    alt="Ethiopian children smiling and running"
-                    fill
-                    priority
-                    className="object-cover object-center scale-105 animate-[pulse_20s_infinite_alternate]"
-                    sizes="100vw"
-                />
-                {/* Soft, modern gradient overlay */}
+                {images.map((src, index) => (
+                    <div
+                        key={src}
+                        className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${index === currentImageIndex ? 'opacity-100' : 'opacity-0'
+                            }`}
+                    >
+                        <Image
+                            src={src}
+                            alt={`Hero Background ${index + 1}`}
+                            fill
+                            priority={index === 0}
+                            className={`object-cover ${index === 1 ? 'object-top' : 'object-center'} scale-105 animate-[pulse_20s_infinite_alternate]`}
+                            sizes="100vw"
+                        />
+                    </div>
+                ))}
+
+                {/* Soft, modern gradient overlay - untouched as requested */}
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/60 to-slate-900/30 z-10" />
             </div>
 
@@ -34,10 +57,6 @@ export default function Hero() {
                 </h2>
 
                 <div className="w-24 h-1 bg-brand-yellow/50 rounded-full mb-8 animate-fade-in-up" style={{ animationDelay: '400ms' }} />
-
-                <p className="text-base md:text-xl text-slate-200 max-w-2xl mb-10 leading-relaxed opacity-90 drop-shadow animate-fade-in-up" style={{ animationDelay: '500ms' }}>
-                    To bridge the gap for Ethiopia’s most underserved populations by providing life-saving humanitarian aid, comprehensive educational support, and specialized medical sponsorships. Built on a five-year legacy of grassroots impact, we empower women, youth, and the elderly through vocational training and sustainable crisis response, ensuring every individual lives with the dignity and opportunity they deserve.
-                </p>
 
                 <div className="flex flex-col sm:flex-row gap-5 justify-center w-full sm:w-auto animate-fade-in-up" style={{ animationDelay: '600ms' }}>
                     <Link

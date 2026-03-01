@@ -39,7 +39,7 @@ export default function ContactPage() {
                                     </li>
                                     <li className="flex items-center">
                                         <span className="w-10 h-10 rounded-full bg-yellow-50 flex items-center justify-center text-brand-yellow mr-4">📞</span>
-                                        <span className="font-medium">+251 911 234 567</span>
+                                        <span className="font-medium">+251 911 607 957</span>
                                     </li>
                                 </ul>
                             </div>

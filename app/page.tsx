@@ -24,6 +24,77 @@ export default function Home() {
                         </p>
                     </div>
 
+                    <div className="text-center max-w-3xl mx-auto mb-20 animate-fade-in-up" style={{ animationDelay: '100ms' }}>
+                        <h2 className="font-poppins font-bold text-4xl md:text-5xl text-slate-900 mb-6 tracking-tight">
+                            Our Vision
+                        </h2>
+                        <div className="w-24 h-1 bg-brand-yellow mx-auto mb-8 rounded-full" />
+                        <p className="text-lg md:text-xl text-slate-600 leading-relaxed font-roboto">
+                            To become a leading catalyst for sustainable change in Ethiopia, where a culture of volunteerism and organized compassion transforms vulnerable communities into resilient villages of hope.
+                        </p>
+                    </div>
+
+                    {/* Core Pillars Section Header */}
+                    <div className="text-center max-w-3xl mx-auto mb-16 animate-fade-in-up" style={{ animationDelay: '150ms' }}>
+                        <h2 className="font-poppins font-bold text-3xl md:text-4xl text-slate-800 mb-4 tracking-tight">
+                            The Three Core Pillars
+                        </h2>
+                        <p className="text-lg text-slate-500 leading-relaxed font-roboto italic opacity-80">
+                            Breaking down our mission into three key action points focused on our stakeholders' goals:
+                        </p>
+                    </div>
+
+                    {/* Core Pillars Grid */}
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-24">
+                        {/* Empowerment Pillar */}
+                        <div className="glass-card bg-white p-8 rounded-3xl group hover-lift relative overflow-hidden transition-all duration-500 animate-fade-in-up" style={{ animationDelay: '200ms' }}>
+                            <div className="absolute top-0 right-0 w-24 h-24 bg-green-50 rounded-bl-full -mr-6 -mt-6 transition-transform group-hover:scale-110 ease-out duration-700 z-0" />
+                            <div className="relative z-10">
+                                <div className="w-14 h-14 bg-green-100 rounded-2xl flex items-center justify-center mb-6 shadow-sm text-2xl group-hover:scale-110 transition-transform duration-300">
+                                    🌱
+                                </div>
+                                <h3 className="font-poppins font-bold text-2xl text-slate-900 mb-4 group-hover:text-brand-green transition-colors">
+                                    Empowerment
+                                </h3>
+                                <p className="text-slate-600 leading-relaxed">
+                                    Providing vocational training and seed capital to youth and women to foster economic independence and self-sufficiency.
+                                </p>
+                            </div>
+                        </div>
+
+                        {/* Protection Pillar */}
+                        <div className="glass-card bg-white p-8 rounded-3xl group hover-lift relative overflow-hidden transition-all duration-500 animate-fade-in-up" style={{ animationDelay: '300ms' }}>
+                            <div className="absolute top-0 right-0 w-24 h-24 bg-yellow-50 rounded-bl-full -mr-6 -mt-6 transition-transform group-hover:scale-110 ease-out duration-700 z-0" />
+                            <div className="relative z-10">
+                                <div className="w-14 h-14 bg-yellow-100 rounded-2xl flex items-center justify-center mb-6 shadow-sm text-2xl group-hover:scale-110 transition-transform duration-300">
+                                    🛡️
+                                </div>
+                                <h3 className="font-poppins font-bold text-2xl text-slate-900 mb-4 group-hover:text-brand-yellow transition-colors">
+                                    Protection
+                                </h3>
+                                <p className="text-slate-600 leading-relaxed">
+                                    Rescuing and raising abandoned children while providing humanitarian relief to the elderly and displaced populations.
+                                </p>
+                            </div>
+                        </div>
+
+                        {/* Resilience Pillar */}
+                        <div className="glass-card bg-white p-8 rounded-3xl group hover-lift relative overflow-hidden transition-all duration-500 animate-fade-in-up" style={{ animationDelay: '400ms' }}>
+                            <div className="absolute top-0 right-0 w-24 h-24 bg-blue-50 rounded-bl-full -mr-6 -mt-6 transition-transform group-hover:scale-110 ease-out duration-700 z-0" />
+                            <div className="relative z-10">
+                                <div className="w-14 h-14 bg-blue-100 rounded-2xl flex items-center justify-center mb-6 shadow-sm text-2xl group-hover:scale-110 transition-transform duration-300">
+                                    🌊
+                                </div>
+                                <h3 className="font-poppins font-bold text-2xl text-slate-900 mb-4 group-hover:text-blue-600 transition-colors">
+                                    Resilience
+                                </h3>
+                                <p className="text-slate-600 leading-relaxed">
+                                    Delivering rapid response to natural and man-made disasters while promoting environmental protection and health initiatives.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
                     {/* Stat Cards Grid */}
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
                         <StatCard value="150+" label="Children Supported" delay="0ms" />

@@ -9,7 +9,7 @@ export default function AboutPage() {
                 {/* Background Image */}
                 <div className="absolute inset-0 z-0 bg-brand-green">
                     <Image
-                        src="/img2.png"
+                        src="/aboutpage1.png"
                         alt="Ethiopian youth in community"
                         fill
                         priority
@@ -46,28 +46,28 @@ export default function AboutPage() {
                         </div>
 
                         <h3 className="font-poppins font-bold text-4xl md:text-5xl text-slate-900 leading-tight">
-                            Our Story
+                            Our Story: From Grassroots Compassion to National Impact
                         </h3>
 
                         <p className="text-lg text-slate-600 leading-relaxed font-roboto">
-                            Tesefa Mender began as a response to the heartbreaking reality of thousands of children living on the streets of Addis Ababa. Founded with the belief that every child deserves a safe home and a chance at a bright future, we started as a small community initiative providing immediate care and food for vulnerable youth.
+                            For over five years, the founders of Hope Village Foundation operated as a dedicated grassroots movement, driven by the belief that organized compassion can transform a nation. What began as a personal mission on social media to provide food security for the elderly and medical funds for the sick has grown into a structured lifeline for thousands of Ethiopia’s most vulnerable citizens.
                         </p>
 
                         <div className="pl-6 border-l-4 border-brand-green/30">
                             <p className="text-lg text-slate-600 leading-relaxed font-roboto italic">
-                                "We recognized that true transformation requires more than just meeting basic needs—it requires deep, trauma-informed care and sustainable pathways forward."
+                                "We realized that true transformation requires more than just temporary aid—it requires a legally recognized, coordinated, and sustainable 'Village of Hope' where every individual can find a path to dignity."
                             </p>
                         </div>
 
                         <p className="text-lg text-slate-600 leading-relaxed font-roboto">
-                            Inspired by hope ('Tesefa' meaning hope in Amharic) and 'Mender' (home/place), we aim to be that safe haven where real change begins.
+                            Inspired by our roots—'Tesfa' (Hope) and 'Mender' (Village)—we have evolved from a community initiative into a formal NGO. Our legacy includes providing annual educational materials to over 1,000 students and standing on the front lines of Ethiopia’s greatest challenges, from the Borana droughts to the Gofa landslide response. Today, we continue to build that safe haven where real, lasting change begins.
                         </p>
                     </div>
 
                     <div className="lg:w-1/2 relative w-full aspect-[4/3] rounded-2xl overflow-hidden shadow-xl group">
                         <Image
-                            src="/img1.png"
-                            alt="Ethiopian children smiling and connecting"
+                            src="/ourstory.png"
+                            alt="Tesefa Mender Story Illustration"
                             fill
                             className="object-cover transition-transform duration-700 group-hover:scale-105"
                             sizes="(max-width: 1024px) 100vw, 50vw"
@@ -108,7 +108,7 @@ export default function AboutPage() {
                                     Our Vision
                                 </h2>
                                 <p className="text-lg text-slate-600 leading-relaxed">
-                                    A world where no child lives on the streets. We envision an Ethiopia where every child has access to comprehensive care, quality education, and the loving embrace of a family environment, breaking the cycle of poverty and street life through sustainable community integration.
+                                    To become a leading catalyst for sustainable change in Ethiopia, where a culture of volunteerism and organized compassion transforms vulnerable communities into resilient villages of hope.
                                 </p>
                             </div>
                         </div>
@@ -173,17 +173,30 @@ export default function AboutPage() {
                 </div>
 
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-                        {['Founder', 'Director of Care', 'Lead Educator', 'Vocational Coordinator'].map((role, i) => (
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                        {[
+                            { role: 'Board Chairperson', image: '/Board Chairperson.jpeg', name: 'Girmachew Assefa' },
+                            { role: 'Executive Director', image: '/Executive Director.jpeg', name: 'Wubeshet Megra' },
+                            { role: 'Vice Board Chairperson', image: '/Vice Board Chairperson.jpeg', name: 'Yodahe Teshome' },
+                            { role: 'Board Secretary', image: '/Board Secretary.jpeg', name: 'Muluken Teshome' },
+                            { role: 'Finance Manager', image: '/Finance Manager.jpeg', name: 'Finance Manager' },
+                            { role: 'Board Member', image: '/Board Member.jpeg', name: 'Barsefa Bereda' },
+                            { role: 'Board Member', image: '/Board Member1.jpeg', name: 'Nadew Dejene' }
+                        ].map((member, i) => (
                             <div key={i} className="glass-card bg-white rounded-3xl p-8 text-center flex flex-col items-center hover-lift group">
-                                <div className="w-28 h-28 rounded-full bg-slate-100 mb-6 flex items-center justify-center text-slate-300 shadow-inner group-hover:bg-green-50 transition-colors duration-300 overflow-hidden relative">
-                                    <span className="text-4xl absolute z-10 transition-transform duration-300 group-hover:scale-110" aria-hidden="true">👤</span>
+                                <div className="w-32 h-32 rounded-full bg-slate-100 mb-6 flex items-center justify-center shadow-inner group-hover:shadow-xl transition-all duration-500 overflow-hidden relative border-4 border-white">
+                                    <Image
+                                        src={member.image}
+                                        alt={member.role}
+                                        fill
+                                        className="object-cover transition-transform duration-500 group-hover:scale-110"
+                                    />
                                 </div>
                                 <h4 className="font-poppins font-bold text-xl text-slate-900 mb-2 group-hover:text-brand-green transition-colors">
-                                    Ato / W/ro Name
+                                    {member.role === 'Vice Board Chairperson' ? 'Mrs. ' : 'Mr. '}{member.name}
                                 </h4>
                                 <p className="text-brand-yellow font-semibold text-sm tracking-wide uppercase">
-                                    {role}
+                                    {member.role}
                                 </p>
                             </div>
                         ))}

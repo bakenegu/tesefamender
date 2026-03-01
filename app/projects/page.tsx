@@ -5,29 +5,40 @@ import ProjectCard from '@/components/ProjectCard';
 export default function ProjectsPage() {
     const projects = [
         {
-            title: "Safe Shelter & Trauma-Informed Care",
-            description: "Immediate protection, counseling, and medical support for youth transitioning off the streets. We provide a secure, loving environment where deep healing can begin.",
-            imageSrc: "/img1.png"
+            title: "Holiday Food Security",
+            amharic: "ለዋና ዋና በአላት አቅም ለሌላቸው ምግብ አቅርቦት",
+            description: "Ensuring no family goes hungry during significant holidays. We provide essential food supplies and nutritional support to those most in need, fostering a spirit of community and celebration for all.",
+            imageSrc: "/Holiday Food Security.png"
         },
         {
-            title: "Life Skills & Education",
-            description: "Formal schooling transition paired with essential life skills training. From emotional regulation and hygiene to critical decision-making and leadership development.",
-            imageSrc: "/img2.png"
+            title: "Student Supplies & Success",
+            amharic: "የተማሪዎች አመታዊ የትምህርት መሳሪያ ማቅረብ",
+            description: "Equipping the next generation with the tools they need to thrive. Every year, we provide comprehensive school kits and learning materials to students who otherwise could not afford to attend school.",
+            imageSrc: "/Student Supplies & Success.jpeg"
         },
         {
-            title: "Vocational Training Workshops",
-            description: "Equipping older youth for self-sufficiency through hands-on skills training in tailoring, woodworking, basic IT, and entrepreneurship essentials.",
-            imageSrc: "/img3.png"
+            title: "Support for the Vulnerable",
+            amharic: "ለአቅመ ደካሞች የተለያዩ ድጋፎች",
+            description: "Providing a dignified life for the elderly and most vulnerable members of our society. Our programs offer tailored humanitarian assistance and social support to ensure no one is left behind.",
+            imageSrc: "/Support for the Vulnerable.jpeg"
         },
         {
-            title: "Family Reunification & Aftercare",
-            description: "Dedicated social workers tracing families, conducting mediation, and providing ongoing support post-reunification to ensure long-term stability and success.",
-            imageSrc: "/img1.png"
+            title: "Rapid Disaster Relief",
+            amharic: "የተፈጥሮ አደጋ ሲደርስ እርዳታ",
+            description: "Standing on the front lines when disaster strikes. We deliver life-saving aid and long-term rehabilitation support to communities affected by natural and man-made emergencies across Ethiopia.",
+            imageSrc: "/Rapid Disaster Relief.jpeg"
         },
         {
-            title: "Community Outreach & Prevention",
-            description: "Street-based interventions and parent education programs designed to identify at-risk families early and prevent children from turning to the streets.",
-            imageSrc: "/img2.png"
+            title: "Healthcare Access & Sponsorships",
+            amharic: "አቅም ለሌላቸው የህክምና እርዳታ",
+            description: "Bridging the gap in healthcare. We facilitate essential medical treatments and financial sponsorships for individuals and families facing life-threatening health challenges without the means to pay.",
+            imageSrc: "/Healthcare Access & Sponsorships.jpeg"
+        },
+        {
+            title: "Integrated Social Welfare",
+            amharic: "በአጠቃላይ በትምህርት፣ ጤና እና ማህበራዊ ድጋፎች",
+            description: "A comprehensive approach to community upliftment. We focus on long-term sustainability through combined initiatives in education, healthcare, and social advocacy to create resilient villages of hope.",
+            imageSrc: "/Integrated Social Welfare.jpeg"
         }
     ];
 
@@ -38,8 +49,8 @@ export default function ProjectsPage() {
                 {/* Background Image */}
                 <div className="absolute inset-0 z-0 bg-brand-green">
                     <Image
-                        src="/img3.png"
-                        alt="Ethiopian youth engaging in an activity"
+                        src="/projectsbg.png"
+                        alt="Tesefa Mender Project Background"
                         fill
                         priority
                         className="object-cover object-center"
@@ -58,7 +69,7 @@ export default function ProjectsPage() {
                         Projects & Programs
                     </h1>
                     <p className="text-xl md:text-2xl text-green-50 max-w-3xl font-light opacity-95 drop-shadow-md animate-fade-in-up" style={{ animationDelay: '200ms' }}>
-                        To bridge the gap for Ethiopia’s underserved populations through humanitarian aid, vocational training, and specialized support.
+                        To bridge the gap for Ethiopia’s most underserved populations by providing life-saving humanitarian aid, comprehensive educational support, and specialized medical sponsorships.
                     </p>
                 </div>
             </section>
@@ -67,14 +78,14 @@ export default function ProjectsPage() {
             <section className="relative -mt-16 z-30 pb-20 md:pb-28 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
                 <div className="glass-card bg-white rounded-3xl p-8 md:p-14 text-center shadow-2xl animate-fade-in-up" style={{ animationDelay: '300ms' }}>
                     <h2 className="font-poppins font-bold text-3xl md:text-4xl text-slate-900 mb-6 tracking-tight">
-                        Transforming Lives Through <span className="text-brand-green">Targeted Programs</span>
+                        Sustainable Impact Through <span className="text-brand-green">Holistic Programs</span>
                     </h2>
                     <div className="w-16 h-1 bg-brand-yellow mx-auto mb-8 rounded-full" />
                     <p className="text-lg text-slate-600 leading-relaxed font-roboto mb-6">
-                        Our projects are designed as a comprehensive continuum of care. From the critical moment a child is welcomed off the streets into our safe shelter, to the proud day they graduate with vocational skills or are joyfully reunited with their family, every step is intentional and deeply supported.
+                        Our initiatives are designed as a comprehensive ecosystem of support, moving beyond temporary aid to create lasting stability. From the critical moment a family receives emergency disaster relief to the day a student walks into a classroom equipped with the tools to succeed, every program is intentional, transparent, and deeply rooted in the community.
                     </p>
                     <p className="text-lg text-slate-600 leading-relaxed font-roboto">
-                        We address immediate safety and trauma needs while simultaneously building long-term independence, resilience, and hope. Explore the core initiatives that make our mission possible.
+                        We address urgent humanitarian needs while simultaneously building the foundations for long-term health, education, and economic independence. Explore the core pillars that allow Hope Village Foundation to transform compassion into measurable action across Ethiopia.
                     </p>
                 </div>
             </section>
@@ -87,6 +98,7 @@ export default function ProjectsPage() {
                             <ProjectCard
                                 key={index}
                                 title={project.title}
+                                amharic={project.amharic}
                                 description={project.description}
                                 imageSrc={project.imageSrc}
                                 delay={`${index * 100}ms`}
@@ -95,6 +107,7 @@ export default function ProjectsPage() {
                     </div>
                 </div>
             </section>
+
 
             {/* Final CTA Banner */}
             <section className="bg-gradient-mission py-24 md:py-32 text-white text-center relative overflow-hidden">

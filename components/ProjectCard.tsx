@@ -3,12 +3,13 @@ import Link from 'next/link';
 
 interface ProjectCardProps {
     title: string;
+    amharic: string;
     description: string;
     imageSrc: string;
     delay?: string;
 }
 
-export default function ProjectCard({ title, description, imageSrc, delay = "0ms" }: ProjectCardProps) {
+export default function ProjectCard({ title, amharic, description, imageSrc, delay = "0ms" }: ProjectCardProps) {
     return (
         <div
             className="glass-card bg-white rounded-3xl overflow-hidden group hover-lift flex flex-col h-full animate-fade-in-up"
@@ -29,6 +30,9 @@ export default function ProjectCard({ title, description, imageSrc, delay = "0ms
 
             {/* Content Container */}
             <div className="p-8 flex flex-col flex-grow relative z-20 bg-white">
+                <div className="text-brand-green font-medium text-sm mb-2 opacity-80 font-poppins">
+                    {amharic}
+                </div>
                 <h3 className="font-poppins font-bold text-2xl text-slate-900 mb-4 group-hover:text-brand-green transition-colors leading-tight">
                     {title}
                 </h3>
