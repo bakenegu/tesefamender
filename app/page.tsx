@@ -1,6 +1,7 @@
 import Hero from '@/components/Hero';
 import StatCard from '@/components/StatCard';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function Home() {
     return (
@@ -47,7 +48,7 @@ export default function Home() {
                     {/* Core Pillars Grid */}
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-24">
                         {/* Empowerment Pillar */}
-                        <div className="glass-card bg-white p-8 rounded-3xl group hover-lift relative overflow-hidden transition-all duration-500 animate-fade-in-up" style={{ animationDelay: '200ms' }}>
+                        <div className="bg-white p-8 rounded-3xl group hover-lift relative overflow-hidden transition-all duration-500 animate-fade-in-up shadow-[0_8px_30px_#0000000a] border border-white" style={{ animationDelay: '200ms' }}>
                             <div className="absolute top-0 right-0 w-24 h-24 bg-green-50 rounded-bl-full -mr-6 -mt-6 transition-transform group-hover:scale-110 ease-out duration-700 z-0" />
                             <div className="relative z-10">
                                 <div className="w-14 h-14 bg-green-100 rounded-2xl flex items-center justify-center mb-6 shadow-sm text-2xl group-hover:scale-110 transition-transform duration-300">
@@ -63,7 +64,7 @@ export default function Home() {
                         </div>
 
                         {/* Protection Pillar */}
-                        <div className="glass-card bg-white p-8 rounded-3xl group hover-lift relative overflow-hidden transition-all duration-500 animate-fade-in-up" style={{ animationDelay: '300ms' }}>
+                        <div className="bg-white p-8 rounded-3xl group hover-lift relative overflow-hidden transition-all duration-500 animate-fade-in-up shadow-[0_8px_30px_#0000000a] border border-white" style={{ animationDelay: '300ms' }}>
                             <div className="absolute top-0 right-0 w-24 h-24 bg-yellow-50 rounded-bl-full -mr-6 -mt-6 transition-transform group-hover:scale-110 ease-out duration-700 z-0" />
                             <div className="relative z-10">
                                 <div className="w-14 h-14 bg-yellow-100 rounded-2xl flex items-center justify-center mb-6 shadow-sm text-2xl group-hover:scale-110 transition-transform duration-300">
@@ -79,7 +80,7 @@ export default function Home() {
                         </div>
 
                         {/* Resilience Pillar */}
-                        <div className="glass-card bg-white p-8 rounded-3xl group hover-lift relative overflow-hidden transition-all duration-500 animate-fade-in-up" style={{ animationDelay: '400ms' }}>
+                        <div className="bg-white p-8 rounded-3xl group hover-lift relative overflow-hidden transition-all duration-500 animate-fade-in-up shadow-[0_8px_30px_#0000000a] border border-white" style={{ animationDelay: '400ms' }}>
                             <div className="absolute top-0 right-0 w-24 h-24 bg-blue-50 rounded-bl-full -mr-6 -mt-6 transition-transform group-hover:scale-110 ease-out duration-700 z-0" />
                             <div className="relative z-10">
                                 <div className="w-14 h-14 bg-blue-100 rounded-2xl flex items-center justify-center mb-6 shadow-sm text-2xl group-hover:scale-110 transition-transform duration-300">
@@ -101,6 +102,78 @@ export default function Home() {
                         <StatCard value="10+" label="Vocational Skills for Youth" delay="100ms" />
                         <StatCard value="100%" label="Trauma-Informed Care" delay="200ms" />
                         <StatCard value="25+" label="Family Reunifications" delay="300ms" />
+                    </div>
+                </div>
+            </section>
+
+            {/* Hope in Action / Gallery Section */}
+            <section className="bg-white py-24 md:py-32 relative overflow-hidden">
+                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div className="flex flex-col md:flex-row items-end justify-between mb-16 gap-6">
+                        <div className="max-w-2xl">
+                            <h2 className="font-poppins font-bold text-4xl md:text-5xl text-slate-900 mb-6 tracking-tight">
+                                Hope in <span className="text-brand-green">Action</span>
+                            </h2>
+                            <p className="text-lg text-slate-600 leading-relaxed font-roboto">
+                                Witness the impact of your support. From providing essential nutrition and healthcare to empowering students with the tools for success, every moment at Hope Village Foundation is a step toward a brighter Ethiopia.
+                            </p>
+                        </div>
+                        <div className="hidden md:block">
+                            <div className="flex items-center gap-2 text-brand-green font-bold tracking-wider uppercase text-sm">
+                                <span className="w-8 h-[2px] bg-brand-yellow"></span>
+                                Our Impact in Photos
+                            </div>
+                        </div>
+                    </div>
+
+                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10">
+                        {/* Photo 1 */}
+                        <div className="relative aspect-[16/10] md:aspect-[4/5] lg:aspect-[16/10] rounded-3xl overflow-hidden shadow-2xl group animate-fade-in-up" style={{ animationDelay: '100ms' }}>
+                            <Image
+                                src="/projects2.jpeg"
+                                alt="Hope Village Foundation impact moment"
+                                fill
+                                className="object-cover transition-transform duration-700 group-hover:scale-105"
+                                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                            />
+                            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                            <div className="absolute bottom-0 left-0 p-8 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500 opacity-0 group-hover:opacity-100 text-white">
+                                <p className="font-poppins font-bold text-xl">Community Support</p>
+                                <p className="text-sm text-green-50/80">Delivering essential services to underserved regions.</p>
+                            </div>
+                        </div>
+
+                        {/* Photo 2 */}
+                        <div className="relative aspect-[16/10] md:aspect-[4/5] lg:aspect-[16/10] rounded-3xl overflow-hidden shadow-2xl group animate-fade-in-up" style={{ animationDelay: '300ms' }}>
+                            <Image
+                                src="/about 2.jpeg"
+                                alt="Hope Village Foundation compassionate care"
+                                fill
+                                className="object-cover transition-transform duration-700 group-hover:scale-105"
+                                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                            />
+                            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                            <div className="absolute bottom-0 left-0 p-8 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500 opacity-0 group-hover:opacity-100 text-white">
+                                <p className="font-poppins font-bold text-xl">Compassionate Care</p>
+                                <p className="text-sm text-green-50/80">Nurturing a culture of volunteerism and hope.</p>
+                            </div>
+                        </div>
+
+                        {/* Photo 3 */}
+                        <div className="relative aspect-[16/10] md:aspect-[4/5] lg:aspect-[16/10] rounded-3xl overflow-hidden shadow-2xl group animate-fade-in-up md:col-span-2 lg:col-span-1" style={{ animationDelay: '500ms' }}>
+                            <Image
+                                src="/projects3.jpeg"
+                                alt="Hope Village Foundation success story"
+                                fill
+                                className="object-cover transition-transform duration-700 group-hover:scale-105"
+                                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 100vw, 33vw"
+                            />
+                            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                            <div className="absolute bottom-0 left-0 p-8 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500 opacity-0 group-hover:opacity-100 text-white">
+                                <p className="font-poppins font-bold text-xl">Sustainable Empowerment</p>
+                                <p className="text-sm text-green-50/80">Creating resilient villages of hope through action.</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </section>

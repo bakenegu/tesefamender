@@ -76,7 +76,7 @@ export default function ProjectsPage() {
 
             {/* Intro Section */}
             <section className="relative -mt-16 z-30 pb-20 md:pb-28 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
-                <div className="glass-card bg-white rounded-3xl p-8 md:p-14 text-center shadow-2xl animate-fade-in-up" style={{ animationDelay: '300ms' }}>
+                <div className="bg-white rounded-3xl p-8 md:p-14 text-center shadow-2xl animate-fade-in-up" style={{ animationDelay: '300ms' }}>
                     <h2 className="font-poppins font-bold text-3xl md:text-4xl text-slate-900 mb-6 tracking-tight">
                         Sustainable Impact Through <span className="text-brand-green">Holistic Programs</span>
                     </h2>

@@ -12,7 +12,7 @@ interface ProjectCardProps {
 export default function ProjectCard({ title, amharic, description, imageSrc, delay = "0ms" }: ProjectCardProps) {
     return (
         <div
-            className="glass-card bg-white rounded-3xl overflow-hidden group hover-lift flex flex-col h-full animate-fade-in-up"
+            className="bg-white rounded-3xl overflow-hidden group hover-lift flex flex-col h-full animate-fade-in-up shadow-[0_8px_30px_#0000000a] border border-white"
             style={{ animationDelay: delay }}
         >
             {/* Image Container */}

@@ -36,7 +36,7 @@ export default function AboutPage() {
 
             {/* Our Story Section */}
             <section className="relative -mt-16 z-30 pb-20 md:pb-32 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
-                <div className="glass-card bg-white rounded-3xl p-8 md:p-16 flex flex-col lg:flex-row items-center gap-12 shadow-2xl animate-fade-in-up" style={{ animationDelay: '300ms' }}>
+                <div className="bg-white rounded-3xl p-8 md:p-16 flex flex-col lg:flex-row items-center gap-12 shadow-2xl animate-fade-in-up" style={{ animationDelay: '300ms' }}>
                     <div className="lg:w-1/2 space-y-8">
                         <div className="flex items-center gap-4 mb-2">
                             <div className="w-12 h-[2px] bg-brand-yellow" />
@@ -82,7 +82,7 @@ export default function AboutPage() {
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
                         {/* Mission Card */}
-                        <div className="glass-card bg-white p-10 md:p-14 rounded-3xl group hover-lift relative overflow-hidden">
+                        <div className="bg-white p-10 md:p-14 rounded-3xl group hover-lift relative overflow-hidden shadow-[0_8px_30px_#0000000a] border border-white">
                             <div className="absolute top-0 right-0 w-32 h-32 bg-green-50 rounded-bl-full -mr-8 -mt-8 transition-transform group-hover:scale-110 ease-out duration-700 z-0" />
                             <div className="relative z-10">
                                 <div className="w-14 h-14 bg-green-100 rounded-2xl flex items-center justify-center mb-8 shadow-sm text-2xl" aria-hidden="true">
@@ -98,7 +98,7 @@ export default function AboutPage() {
                         </div>
 
                         {/* Vision Card */}
-                        <div className="glass-card bg-white p-10 md:p-14 rounded-3xl group hover-lift relative overflow-hidden">
+                        <div className="bg-white p-10 md:p-14 rounded-3xl group hover-lift relative overflow-hidden shadow-[0_8px_30px_#0000000a] border border-white">
                             <div className="absolute top-0 right-0 w-32 h-32 bg-yellow-50 rounded-bl-full -mr-8 -mt-8 transition-transform group-hover:scale-110 ease-out duration-700 z-0" />
                             <div className="relative z-10">
                                 <div className="w-14 h-14 bg-yellow-100 rounded-2xl flex items-center justify-center mb-8 shadow-sm text-2xl" aria-hidden="true">
@@ -175,15 +175,15 @@ export default function AboutPage() {
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
                         {[
-                            { role: 'Board Chairperson', image: '/Board Chairperson.jpeg', name: 'Girmachew Assefa' },
+                            { role: 'Board Chairperson', image: '/Board Chairperson.jpeg', name: 'Girmachew Asfaw' },
                             { role: 'Executive Director', image: '/Executive Director.jpeg', name: 'Wubeshet Megra' },
                             { role: 'Vice Board Chairperson', image: '/Vice Board Chairperson.jpeg', name: 'Yodahe Teshome' },
                             { role: 'Board Secretary', image: '/Board Secretary.jpeg', name: 'Muluken Teshome' },
-                            { role: 'Finance Manager', image: '/Finance Manager.jpeg', name: 'Finance Manager' },
+                            { role: 'Finance Manager', image: '/Finance Manager.jpeg', name: 'Endale Biru' },
                             { role: 'Board Member', image: '/Board Member.jpeg', name: 'Barsefa Bereda' },
                             { role: 'Board Member', image: '/Board Member1.jpeg', name: 'Nadew Dejene' }
                         ].map((member, i) => (
-                            <div key={i} className="glass-card bg-white rounded-3xl p-8 text-center flex flex-col items-center hover-lift group">
+                            <div key={i} className="bg-white rounded-3xl p-8 text-center flex flex-col items-center hover-lift group shadow-[0_8px_30px_#0000000a] border border-white">
                                 <div className="w-32 h-32 rounded-full bg-slate-100 mb-6 flex items-center justify-center shadow-inner group-hover:shadow-xl transition-all duration-500 overflow-hidden relative border-4 border-white">
                                     <Image
                                         src={member.image}
